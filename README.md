@@ -49,7 +49,7 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
 </p>
 
-**Hardware and tools:** PCB design (TODO: add your tool), SPICE simulation, Wokwi, oscilloscope and multimeter
+**Hardware and tools:** PCB design (KiCad), SPICE simulation, Wokwi, Oscilloscope and multimeter, Intel Quartus, ModelSim
 
 ---
 
@@ -64,30 +64,23 @@
       <p>Custom electric guitar distortion pedal designed and built from scratch: circuit design, PCB layout, enclosure and testing.</p>
       <p><b>Stack:</b> Analog design, PCB layout, SPICE<br/>
       <b>Status:</b> 🔨 In progress</p>
-      <p><a href="https://github.com/YOURUSERNAME/TODO-repo-name">Repo</a></p>
+      <p><a href="https://github.com/Shay-Naz/TODO-repo-name">Repo</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🌀 Mandelbrot Renderer</h3>
       <p>Fractal renderer written in C that outputs a PPM image.</p>
       <p><b>Stack:</b> C<br/>
       <b>Status:</b> ✅ Done</p>
-      <p><a href="https://github.com/YOURUSERNAME/TODO-repo-name">Repo</a></p>
+      <p><a href="https://github.com/Shay-Naz/TODO-repo-name">Repo</a></p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🏓 Pong in C</h3>
-      <p>A simple Pong game written in C.</p>
-      <p><b>Stack:</b> C<br/>
-      <b>Status:</b> 🔨 In progress</p>
-      <p><a href="https://github.com/YOURUSERNAME/TODO-repo-name">Repo</a></p>
-    </td>
     <td width="50%" valign="top">
       <h3>🐾 ESP32 Desk Buddy</h3>
       <p>A study-timer desk pet running on an ESP32.</p>
       <p><b>Stack:</b> ESP32, C/C++, Wokwi<br/>
       <b>Status:</b> 📝 Planned</p>
-      <p><a href="https://github.com/YOURUSERNAME/TODO-repo-name">Repo</a></p>
+      <p><a href="https://github.com/Shay-Naz/TODO-repo-name">Repo</a></p>
     </td>
   </tr>
   <!-- NEW PROJECT: copy a <tr> block above and edit it -->
@@ -104,8 +97,8 @@
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOURUSERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOURUSERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Shay-Naz&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shay-Naz&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 
