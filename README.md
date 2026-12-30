@@ -9,11 +9,11 @@
 <h1 align="center">Hello, I'm Shay 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Electrical+and+Computer+Systems+engineering+student+%40+Monash;Embedded+systems+%7C+Digital+design+%7C+Analog;Building+things+from+silicon+to+software" alt="typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Electrical+engineering+student+%40+Monash;Embedded+systems+%7C+Digital+design+%7C+Analog;Building+things+from+silicon+to+software" alt="typing intro" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Monash-Electrical_Engineering-006DAE?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Monash-Electrical_and_Computer_Systems_Engineering-006DAE?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Open_to-Internships-2ea44f?style=for-the-badge" />
 </p>
 
