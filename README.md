@@ -66,20 +66,13 @@
       <b>Status:</b> 🔨 In progress</p>
       <p><a href="https://github.com/Shay-Naz/TODO-repo-name">Repo</a></p>
     </td>
-    <td width="50%" valign="top">
-      <h3>🌀 Mandelbrot Renderer</h3>
-      <p>Fractal renderer written in C that outputs a PPM image.</p>
-      <p><b>Stack:</b> C<br/>
-      <b>Status:</b> ✅ Done</p>
-      <p><a href="https://github.com/Shay-Naz/TODO-repo-name">Repo</a></p>
-    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🐾 ESP32 Desk Buddy</h3>
       <p>A study-timer desk pet running on an ESP32.</p>
       <p><b>Stack:</b> ESP32, C/C++, Wokwi<br/>
-      <b>Status:</b> 📝 Planned</p>
+      <b>Status:</b> 🔨 In progress</p>
       <p><a href="https://github.com/Shay-Naz/TODO-repo-name">Repo</a></p>
     </td>
   </tr>
