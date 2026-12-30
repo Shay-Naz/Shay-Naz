@@ -15,7 +15,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Monash-Electrical_Engineering-006DAE?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Open_to-Internships-2ea44f?style=for-the-badge" />
-  <img src="https://komarev.com/ghpvc/?username=Shay-Naz&style=for-the-badge&color=blueviolet" />
 </p>
 
 ---
