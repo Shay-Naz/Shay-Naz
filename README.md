@@ -21,19 +21,19 @@
 
 ## 👤 About me
 
-- 🎓 Electrical and Computer Systems Engineering student at **Monash University**
-- 🎸 I play a bit of guitar and make some projects based on that
-- 🎯 Aiming for hardware/embedded engineering and, eventually, chip design
-- 📫 Reach me: **https://www.linkedin.com/in/shay-nazareth-098797419/**
+-  Electrical and Computer Systems Engineering student at **Monash University**
+-  I play a bit of guitar and make some projects based on that
+-  Aiming for hardware/embedded engineering and, eventually, chip design
+-  Reach me: **https://www.linkedin.com/in/shay-nazareth-098797419/**
 
 ## 🌱 Currently
 
 | | |
 |---|---|
-| 📚 **Learning** | C/C++ MIPS assembly, Verilog |
-| 🔨 **Building** | A custom guitar distortion pedal, ESP32 desk buddy, Soil water volume sensor PCB |
-| 🎯 **Next up** | A CPU in Verilog on FPGA, a Tiny Tapeout chip |
-| 💼 **Looking for** | Year 2 internship, summer vacation roles |
+| **Learning** | C/C++ MIPS assembly, Verilog |
+| **Building** | A custom guitar distortion pedal, ESP32 desk buddy, Soil water volume sensor PCB |
+| **Next up** | A CPU in Verilog on FPGA, a Tiny Tapeout chip |
+| **Looking for** | Year 2 internship, summer vacation roles |
 
 ## 🛠️ Toolbox
 
@@ -60,30 +60,30 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎸 Guitar Distortion Pedal</h3>
+      <h3> Guitar Distortion Pedal</h3>
       <p>Custom electric guitar distortion pedal designed and built from scratch: circuit design, PCB layout, enclosure and testing.</p>
       <p><b>Stack:</b> Analog design, PCB layout, SPICE<br/>
-      <b>Status:</b> 🔨 In progress</p>
+      <b>Status:</b> In progress</p>
       <p><a href="https://github.com/Shay-Naz/TODO-repo-name">Repo</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🐾 ESP32 Desk Buddy</h3>
+      <h3> ESP32 Desk Buddy</h3>
       <p>A study-timer desk pet running on an ESP32.</p>
       <p><b>Stack:</b> ESP32, C/C++, Wokwi<br/>
-      <b>Status:</b> 🔨 In progress</p>
+      <b>Status:</b> In progress</p>
       <p><a href="https://github.com/Shay-Naz/TODO-repo-name">Repo</a></p>
     </td>
   </tr>
   <!-- NEW PROJECT: copy a <tr> block above and edit it -->
 </table>
 
-### 🔜 Coming soon
+### Coming soon
 
-- [ ] 🧠 Simple CPU in Verilog, running on an FPGA
-- [ ] 🧱 Tiny Tapeout chip submission
-- [ ] 🔊 Signal processing project (from Signals and Systems)
+- [ ] Simple CPU in Verilog, running on an FPGA
+- [ ] Tiny Tapeout chip submission
+- [ ] Signal processing project (from Signals and Systems)
 
 ---
 
