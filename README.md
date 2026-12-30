@@ -31,7 +31,7 @@
 | | |
 |---|---|
 | 📚 **Learning** | C/C++ MIPS assembly, Verilog |
-| 🔨 **Building** | A custom guitar distortion pedal, ESP32 desk buddy |
+| 🔨 **Building** | A custom guitar distortion pedal, ESP32 desk buddy, Soil water volume sensor PCB |
 | 🎯 **Next up** | A CPU in Verilog on FPGA, a Tiny Tapeout chip |
 | 💼 **Looking for** | Year 2 internship, summer vacation roles |
 
